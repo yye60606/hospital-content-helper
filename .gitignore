@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+*.csv
+compete.json
+channels.json
+blog_check.json
+new_titles.json
+기록/
